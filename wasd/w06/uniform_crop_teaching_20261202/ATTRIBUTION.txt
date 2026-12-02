@@ -1,0 +1,13 @@
+lesson01: Учебный пример. «Sticky Keys» — Alan Levine; https://www.flickr.com/photos/cogdog/16898226575; CC BY2.0 https://creativecommons.org/licenses/by/2.0/. Кадрирование, показ LR, выделение области; учебная правка только там, где объяснена.
+
+lesson02: Учебный пример. «BMW 325 custom» — Jason; https://www.flickr.com/photos/jason_burmeister/2350503333/; CC BY2.0 https://creativecommons.org/licenses/by/2.0/. Кадрирование, показ LR, выделение области; учебная правка только там, где объяснена.
+
+lesson03: Учебный пример. «P1060704.JPG» — Richard Gifford; https://www.flickr.com/photos/rgifford/2359444968; CC BY2.0 https://creativecommons.org/licenses/by/2.0/. Кадрирование, показ LR, выделение области; учебная правка только там, где объяснена.
+
+practice01: Учебный пример. «Sticky Keys» — Alan Levine; https://www.flickr.com/photos/cogdog/16898226575; CC BY2.0 https://creativecommons.org/licenses/by/2.0/. Кадрирование, показ LR, выделение области; учебная правка только там, где объяснена.
+
+practice02: Учебный пример. «P1060704.JPG» — Richard Gifford; https://www.flickr.com/photos/rgifford/2359444968; CC BY2.0 https://creativecommons.org/licenses/by/2.0/. Кадрирование, показ LR, выделение области; учебная правка только там, где объяснена.
+
+control_yes: «Sticky Keys» — Alan Levine; https://www.flickr.com/photos/cogdog/16898226575; CC BY 2.0 https://creativecommons.org/licenses/by/2.0/. Изменения: подготовка производных изображений для оценки, обрезка; LR увеличено nearest-neighbor, выделение области и затемнение окружения. Автор фотографии не заявлял одобрения исследования.
+
+control_no: «P1060704.JPG» — Richard Gifford; https://www.flickr.com/photos/rgifford/2359444968; CC BY 2.0 https://creativecommons.org/licenses/by/2.0/. Изменения: подготовка производных изображений для оценки, обрезка; LR увеличено nearest-neighbor, выделение области и затемнение окружения. Автор фотографии не заявлял одобрения исследования.
