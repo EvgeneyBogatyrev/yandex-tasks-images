@@ -1,0 +1,13 @@
+WASD image-quality study. Teaching and control materials.
+
+«BMW 325 custom» — Jason; https://www.flickr.com/photos/jason_burmeister/2350503333/; CC BY2.0 https://creativecommons.org/licenses/by/2.0/.
+Aligned native crops; synthetic local distortion when specified; author mask/NN/red contour/shading.
+
+«P1060704.JPG» — Richard Gifford; https://www.flickr.com/photos/rgifford/2359444968; CC BY2.0 https://creativecommons.org/licenses/by/2.0/.
+Aligned native crops; synthetic local distortion when specified; author mask/NN/red contour/shading.
+
+«Sticky Keys» — Alan Levine; https://www.flickr.com/photos/cogdog/16898226575; CC BY2.0 https://creativecommons.org/licenses/by/2.0/.
+Aligned native crops; synthetic local distortion when specified; author mask/NN/red contour/shading.
+
+Photographs licensed CC BY2.0 https://creativecommons.org/licenses/by/2.0/ .
+Editorial examples only; not natural SR artifact annotations or study results.
