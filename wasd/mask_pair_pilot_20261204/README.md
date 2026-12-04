@@ -1,0 +1,1 @@
+Research display stimuli for a blinded comparison of artifact masks on historical OpenImages and DeSRA super-resolution outputs. Red indicates a proposed boundary. The controls use procedural graphics. Source image rights remain with the original owners.
